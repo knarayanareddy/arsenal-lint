@@ -13,5 +13,5 @@
     "demo:ci": "ARSENAL_DATA_PATH=fixtures/catalog node --experimental-strip-types src/arsenallint-cli.ts demo"
   },
   "dependencies": {},
-  "devDependencies": { "@types/node": "^22.15.0", "typescript": "^5.8.3" }
+  "devDependencies": { "@types/node": "^22.15.0", "typescript": "^7.1.2" }
 }
